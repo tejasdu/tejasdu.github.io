@@ -1,114 +1,70 @@
-import React, { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { useRef, useState } from 'react'
 import TimelineExperience from '../Experience/TimelineExperience'
 import NarrowProjects from '../Projects/NarrowProjects'
 import EducationSection from '../Education/EducationSection'
 import NarrowSkills from '../Skills/NarrowSkills'
 
 export default function SharedWindow({ portfolioData }) {
-  const [activeTab, setActiveTab] = useState('experience')
-
+  const [activeIndex, setActiveIndex] = useState(0)
+  const tabRefs = useRef([])
+  const { experiences, projects, education, skills } = portfolioData
   const tabs = [
-    { id: 'experience', label: 'Experience', count: portfolioData.experiences.length },
-    { id: 'projects', label: 'Projects', count: portfolioData.projects.length },
-    { id: 'education', label: 'Education' },
-    { id: 'skills', label: 'Skills' },
+    { id: 'experience', label: 'Experience', content: <TimelineExperience experiences={experiences} /> },
+    { id: 'projects', label: 'Projects', content: <NarrowProjects projects={projects} /> },
+    { id: 'education', label: 'Education', content: <EducationSection education={education} /> },
+    { id: 'skills', label: 'Skills', content: <NarrowSkills skillsData={skills} /> },
   ]
 
+  function handleTabKey(event, index) {
+    let nextIndex
+
+    switch (event.key) {
+      case 'ArrowLeft': nextIndex = (index - 1 + tabs.length) % tabs.length; break
+      case 'ArrowRight': nextIndex = (index + 1) % tabs.length; break
+      case 'Home': nextIndex = 0; break
+      case 'End': nextIndex = tabs.length - 1; break
+      default: return
+    }
+
+    event.preventDefault()
+    setActiveIndex(nextIndex)
+    tabRefs.current[nextIndex]?.focus()
+  }
+
   return (
-    <section className="w-full space-y-7 pt-4">
-      
-      {/* Seamless Gradient Divider (fades softly to edges) */}
-      <div className="w-full h-px bg-gradient-to-r from-transparent via-zinc-800 to-transparent" />
-      
-      {/* Minimalist Tab Navigation with Number Counters & Sliding Underline */}
-      <div className="flex items-center gap-6 sm:gap-8 border-b border-zinc-900/80 pb-2.5">
-        {tabs.map((tab) => {
-          const isActive = activeTab === tab.id
-
-          return (
-            <button
-              key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
-              className={`relative pb-2.5 text-sm font-medium transition-colors select-none flex items-center gap-1.5 ${
-                isActive ? 'text-white' : 'text-zinc-500 hover:text-zinc-300'
-              }`}
-            >
-              <span>{tab.label}</span>
-              {tab.count !== undefined && (
-                <span className={`text-[11px] font-mono transition-colors ${
-                  isActive ? 'text-zinc-400' : 'text-zinc-600'
-                }`}>
-                  ({tab.count})
-                </span>
-              )}
-              
-              {/* Active Underline Indicator */}
-              {isActive && (
-                <motion.div
-                  layoutId="tabUnderline"
-                  className="absolute bottom-[-1px] left-0 right-0 h-[1.5px] bg-white rounded-full"
-                  transition={{ type: "spring", stiffness: 450, damping: 35 }}
-                />
-              )}
-            </button>
-          )
-        })}
+    <section className="portfolio-work" id="work" tabIndex={-1} aria-label="Portfolio sections">
+      <div className="portfolio-tabs" role="tablist" aria-label="Portfolio sections">
+        {tabs.map(({ id, label }, index) => (
+          <button
+            key={id}
+            ref={element => { tabRefs.current[index] = element }}
+            type="button"
+            id={`tab-${id}`}
+            role="tab"
+            aria-selected={activeIndex === index}
+            aria-controls={`panel-${id}`}
+            tabIndex={activeIndex === index ? 0 : -1}
+            onClick={() => setActiveIndex(index)}
+            onKeyDown={event => handleTabKey(event, index)}
+          >
+            {label}
+          </button>
+        ))}
       </div>
 
-      {/* Shared Window Display Area */}
-      <div className="relative min-h-[300px]">
-        <AnimatePresence mode="wait">
-          {activeTab === 'experience' && (
-            <motion.div
-              key="tab-experience"
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.18 }}
-            >
-              <TimelineExperience experiences={portfolioData.experiences} />
-            </motion.div>
-          )}
-
-          {activeTab === 'projects' && (
-            <motion.div
-              key="tab-projects"
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.18 }}
-            >
-              <NarrowProjects projects={portfolioData.projects} />
-            </motion.div>
-          )}
-
-          {activeTab === 'education' && (
-            <motion.div
-              key="tab-education"
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.18 }}
-            >
-              <EducationSection education={portfolioData.education} />
-            </motion.div>
-          )}
-
-          {activeTab === 'skills' && (
-            <motion.div
-              key="tab-skills"
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.18 }}
-            >
-              <NarrowSkills skillsData={portfolioData.skills} />
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </div>
-
+      {tabs.map(({ id, content }, index) => (
+        <div
+          className="portfolio-panel"
+          key={id}
+          id={`panel-${id}`}
+          role="tabpanel"
+          aria-labelledby={`tab-${id}`}
+          tabIndex={0}
+          hidden={activeIndex !== index}
+        >
+          {content}
+        </div>
+      ))}
     </section>
   )
 }

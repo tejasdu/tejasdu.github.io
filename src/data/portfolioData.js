@@ -7,13 +7,15 @@ export const portfolioData = {
     avatar: asset("/pfp-focus.jpg"),
     statusBadge: "Open to Software Engineering Roles",
     location: "Ann Arbor, MI • United States",
-    shortBio: "Product and solutions-oriented engineer who loves the technical challenge of identifying ambiguous stakeholder needs and transforming them into actionable solutions to drive real business impact.",
-    extendedBio: "I recently completed a B.S. in Computer Science at the University of Michigan and am looking for the next step in my career. I thrive in environments where I can collaborate across teams, continuously learn, and problem-solve in fast-paced situations.",
+    shortBio: "I am a product and solutions-oriented engineer with experience building AI-powered applications, integrating enterprise systems in workflows, and working directly with end users to solve complex technical problems.",
+    extendedBio: "I thrive in technically challenging environments where I can work directly in stakeholder environments and collaborate across teams on ambiguous problems.",
+    interests: "Outside of work, I'm deeply interested in exploring new cuisines, reading science fiction, and watching Formula 1.",
     socials: {
       github: "https://github.com/tejasdu",
       linkedin: "https://www.linkedin.com/in/tejas-dumpeta/",
       email: "tejasd2022@gmail.com",
       phone: "+1 (734) 489-4824",
+      substack: "https://tejasdu.substack.com/",
       resume: "https://drive.google.com/file/d/1xhnspHIxKwvVYdZ-IncYfYQGKHef3mAQ/view?usp=sharing",
     },
     bentoHighlights: [
@@ -92,8 +94,8 @@ export const portfolioData = {
       logoBg: "bg-[#00274c]",
       period: "May 2025 – May 2026",
       location: "Ann Arbor, MI",
-      summary: "Architected automated real-time ETL pipelines and high-throughput NDJSON streaming services across enterprise networks.",
-      techStack: ["Python", "FastAPI", "NDJSON", "PostgreSQL", "AWS", "OpenShift", "Docker", "REST APIs"],
+      summary: "Built enterprise data integrations, AI-powered applications, and backend systems to improve infrastructure visibility and operational workflows.",
+      techStack: ["Python", "API Integrations", "ETL Pipelines", "Applied AI & RAG", "LLM Evaluations", "FastAPI", "Prompt Engineering"],
       achievements: [
         "Architected automated ETL pipelines integrating Sunbird DC Track and Netbox APIs to synchronize server inventory across 23,000+ network devices in real time.",
         "Redesigned the backend of a Wi-Fi Usage Data analytics application by replacing a legacy Splunk polling with FastAPI NDJSON streaming, enabling low-latency, real-time delivery of RADIUS queries."
@@ -109,8 +111,8 @@ export const portfolioData = {
       logoBg: "bg-zinc-950",
       period: "August 2025 – December 2025",
       location: "Ann Arbor, MI",
-      summary: "Engineered high-throughput 3D reconstruction and synthetic data pipelines for autonomous vehicle simulation.",
-      techStack: ["Python", "PyTorch", "Gaussian Splatting", "Semantic Segmentation", "Inpainting", "Computer Vision"],
+      summary: "Developed and evaluated 3D reconstruction pipelines to create digital twins for autonomous vehicle simulation and testing.",
+      techStack: ["Python", "Computer Vision", "Gaussian Splatting", "Semantic Segmentation", "3D Reconstruction", "Model Evaluation"],
       achievements: [
         "Engineered an end-to-end 3D reconstruction pipeline using Gaussian Splatting to process 18,000+ real-world images into an autonomous vehicle digital twin of the Mcity test track.",
         "Integrated semantic segmentation and inpainting workflows into the pipeline to enable dynamic object removal, insertion, and synthetic edge-case scenario generation."
@@ -118,7 +120,7 @@ export const portfolioData = {
     },
     {
       id: "exp-3",
-      role: "Technical Solutions Consultant",
+      role: "Technology Consultant II",
       company: "University of Michigan - IT Services",
       companyUrl: "https://its.umich.edu",
       logo: asset("/logos/umich-its.png"),
@@ -126,8 +128,8 @@ export const portfolioData = {
       logoBg: "bg-[#00274c]",
       period: "July 2024 – May 2026",
       location: "Ann Arbor, MI",
-      summary: "Provided frontline technical consulting and cross-system incident diagnostics across 19+ campus departments.",
-      techStack: ["Technical Consulting", "Incident Management", "Stakeholder Triage", "Linux", "macOS", "Diagnostics"],
+      summary: "Worked directly with university stakeholders to troubleshoot complex technical issues, integrate enterprise platforms, and support technology adoption across campus.",
+      techStack: ["Technical Consulting", "Enterprise Integrations", "Identity & Access Management", "Root-Cause Analysis", "Stakeholder Management", "Technical Onboarding", "Incident Resolution"],
       achievements: [
         "Delivered technical diagnostic resolutions on university-managed applications & software for faculty and students across 19+ campus departments and 3 campus computing sites to aid in smooth business operations.",
         "Triaged and resolved complex system incidents across university enterprise software and macOS, Windows, and Linux environments."
@@ -136,15 +138,16 @@ export const portfolioData = {
     {
       id: "exp-4",
       role: "Technology and Cybersecurity Intern",
-      company: "Spire Investment Partners",
-      companyUrl: "https://www.spireip.com/",
-      logo: asset("/logos/spire.png"),
-      logoFit: "cover-left",
+      company: "Concurrent",
+      formerName: "Spire Investment Partners",
+      companyUrl: "https://poweredbyconcurrent.com/",
+      logo: asset("/logos/concurrent.png"),
+      logoFit: "cover",
       logoBg: "bg-white",
       period: "June 2024 – August 2024",
       location: "McLean, VA",
-      summary: "Scoped identity architecture and engineered automated onboarding workflows across Microsoft cloud infrastructure.",
-      techStack: ["Azure", "SQL", "REST APIs", "SDLC", "Security & Compliance", "Technical Documentation"],
+      summary: "Translated business requirements into enterprise software solutions and automated workflows to improve internal operations.",
+      techStack: ["Requirements Scoping", "Workflow Automation", "Azure", "SQL", "REST APIs", "Technical Documentation", "Business Process Improvement"],
       achievements: [
         "Built a centralized staff directory and identity verification pipeline via Azure and SQL REST APIs for 300+ employees, cutting onboarding approval time by 60%.",
         "Managed concurrent security and IT initiatives across the full SDLC, authoring system architecture documentation and rollout plans for executive stakeholders."
@@ -160,8 +163,8 @@ export const portfolioData = {
       logoBg: "bg-[#ea532a]",
       period: "June 2023 – August 2023",
       location: "Bengaluru, India",
-      summary: "Optimized aerial dataset processing algorithms for enterprise geospatial 3D scene reconstruction.",
-      techStack: ["Python", "Geospatial Data", "Image Processing", "Algorithms", "Optimization"],
+      summary: "Developed internal software tools to optimize drone imagery processing & worksite visualization",
+      techStack: ["Python", "Tkinter", "Image Processing", "Process Automation", "Technical Research"],
       achievements: [
         "Built an aerial photo deduplication tool that accelerated post-drone mission image processing by 20% for worksite visualization in an enterprise 3D geospatial site analytics platform."
       ]
@@ -172,21 +175,23 @@ export const portfolioData = {
     {
       id: "proj-pitwall",
       title: "F1 Pitwall Telemetry Engine",
-      badge: "Real-Time Systems",
-      category: "Systems & Infrastructure",
+      category: "Personal Project / Real-Time Systems",
       tagline: "Real-time Formula 1 pit wall platform streaming live vehicle tracking and telemetry analytics for past F1 Grand Prix sessions.",
       liveUrl: "https://pitwall-f1.live/",
       githubUrl: "https://github.com/tejasdu/pitwall-telemetry-engine",
-      techStack: ["Python", "FastAPI", "WebSockets", "Docker", "Nginx", "OCI", "Pydantic"],
-      highlights: [
-        "Built a 60 FPS race replay engine in Python and FastAPI, streaming live vehicle positions, speed, and powertrain telemetry across all 20 cars via WebSockets with <15ms latency.",
-        "Fused asynchronous multi-rate sensor streams (low-frequency GPS with high-frequency car sensors) using temporal interpolation to ensure fluid, jitter-free car movement on track.",
-        "Processed and cached ~17 GB of telemetry data across 87 Grand Prix sessions, deploying containerized production services with Docker and Nginx on Oracle Cloud."
+      techStack: ["Python", "FastAPI", "WebSockets", "Docker", "Nginx", "Oracle Cloud"],
+      preview: {
+        src: asset("projects/pitwall.png"),
+        alt: "Qatar Grand Prix replay with the Lusail circuit, standings and cockpit telemetry for Norris and Russell.",
+        width: 2940, height: 1598
+      },
+      details: [
+        "Formula 1 generates an enormous amount of telemetry that viewers rarely get to explore. I wanted to recreate the pit wall experience through interactive race replays and vehicle performance visualization.",
+        "The biggest challenge was synchronizing GPS and vehicle sensor data collected at different frequencies. Using temporal interpolation, the engine reconstructs smooth 60 FPS replays and streams synchronized telemetry through WebSockets.",
+        "To address API rate limits and expensive on-demand fetching, I built a caching pipeline that prepares and stores historical race sessions ahead of time."
       ],
-      deepDive: {
-        problem: "Cars broadcast GPS coordinates slowly (~3–4 times per sec), but engine sensors broadcast quickly (~10–20 times per sec). Merging these raw numbers directly caused cars to stutter and teleport across the track instead of moving smoothly at 60 FPS.",
-        solution: "Built an asynchronous FastAPI pipeline that fills in timing gaps using linear interpolation. By pre-calculating smooth coordinates server-side into an in-memory ring buffer, we stream synchronized data for all 20 cars over a single low-latency WebSocket connection.",
-        architecture: `[Historical F1 Data Feeds] (~17 GB across 87 Grand Prix)
+      diagramTitle: "Pipeline Topology",
+      diagram: `[Historical F1 Data Feeds] (~17 GB across 87 Grand Prix)
           │
           ▼  (Async Ingestion + Polite Rate-Limit Pacing)
 [FastAPI Telemetry Ingestion]
@@ -202,25 +207,116 @@ export const portfolioData = {
           │
           ▼  (Real-Time Track Canvas & Live Telemetry Graphs)
 [Client Pitwall UI (React)]`
-      }
+    },
+    {
+      id: "proj-api-assistant",
+      title: "AI-Powered (U-M Maizey) API Discovery Assistant",
+      showcaseUrl: "https://drive.google.com/file/d/1BXPVPM-v5ArEMxpZgqJJ9gixw8vupls4/view?usp=sharing",
+      category: "U-M ITS / Applied AI",
+      tagline: "Making university APIs more accessible through a conversational AI assistant that simplifies endpoint discovery, authentication, and code generation.",
+      techStack: ["Python", "Streamlit", "Maizey", "Swagger/OpenAPI"],
+      preview: {
+        src: asset("projects/api-assistant.png"),
+        alt: "University of Michigan API Directory chat with Maizey, example questions and a new chat button.",
+        width: 1832, height: 910
+      },
+      details: [
+        "Navigating Michigan's API directory requires users to understand endpoint specifications, authentication, and technical documentation. We wanted to make that information accessible through natural language.",
+        "Built on U-M's Maizey platform, the assistant uses API documentation to recommend endpoints and generate contextual code examples, and answer questions about Michigan's API Directory.",
+        "The application uses a Streamlit frontend connected to U-M's Maizey AI platform through custom prompting logic. Swagger/OpenAPI documentation grounds the assistant's responses in actual endpoint specifications, authentication requirements, and response schemas.",
+        "The main challenge was ensuring the model didn't fabricate endpoints or parameters. We evaluated approximately 340 questions across 43 APIs, refining prompts and model configurations over three testing rounds."
+      ],
+      diagramTitle: "Application Architecture",
+      diagramImage: asset("projects/api-assistant.svg"),
+      diagramAlt: "Streamlit sends questions to a custom prompt engine connected to Maizey and Swagger documentation for 43 APIs. Answers return to chat, and logs support manual evaluation."
+    },
+    {
+      id: "proj-netbox",
+      title: "Network Infrastructure Data Integration",
+      showcaseUrl: "https://drive.google.com/file/d/10InUGUe1oICh5BRWi6X5SagChDA0_I2Z/view?usp=sharing",
+      category: "U-M ITS / Enterprise Integration",
+      tagline: "Unifying fragmented infrastructure data across multiple enterprise systems to establish a reliable source of truth for Michigan's network infrastructure web.",
+      techStack: ["Python", "OracleDB", "Sunbird dcTrack", "NetBox", "PostgreSQL"],
+      details: [
+        "Michigan's network infrastructure data is distributed across multiple systems and internal tools, making it difficult for infrastructure teams to maintain a consistent record of their assets.",
+        "I built Python ETL pipelines connecting network asset data across Sunbird DCTrack, OracleDB, and NetBox to consolidate this information.",
+        "The complexity wasn't in connecting the systems, but reconciling inconsistent records, mapping different data models, and ensuring repeated synchronization runs maintained data integrity across 23,000+ network devices."
+      ],
+      diagramTitle: "Data Integration Architecture",
+      diagram: `[Source systems]                [Python ETL]
+ U-M API Directory ──────┬────▶ Locations & organization
+ UMNet Oracle DB ────────┘         │
+    └─────────────────────────▶ IP address management
+ Git / YAML ─────────────┬────▶ Hardware catalog
+ EquipDB Oracle DB ──────┘         │
+    └─────────────────────────▶ Devices & virtual chassis
+ Sunbird dcTrack ─────────────▶ Racks & placement
+
+[Locations + catalog + EquipDB]
+          │
+          ▼
+[Device synchronization]
+          ├──▶ Match serial numbers to dcTrack racks
+          └──▶ Combine IP data, modules & asset records
+                         │
+                         ▼
+[Python ETL] ── JSON ──▶ [NetBox REST API] ──┐
+      ↕                                      ▼
+[SyncState IDs] ◀─────▶ [datasync plugin] ──▶ [PostgreSQL]`
+    },
+    {
+      id: "proj-umazing",
+      title: "UMazing • AI Academic Advisor",
+      category: "Team Project / Applied AI",
+      tagline: "Conversational AI degree advisor that audits student transcripts and generates prerequisite-verified course recommendations.",
+      devpostUrl: "https://devpost.com/software/umazing",
+      githubUrl: "https://github.com/MishanGagnon/mhacks2024",
+      techStack: ["Next.js", "TypeScript", "Python", "PostgreSQL", "FastAPI", "OpenAI", "Railway", "Vercel"],
+      preview: {
+        src: asset("projects/umazing.png"),
+        alt: "UMazing answering a student's question with a scatter plot of ten EECS classes.",
+        width: 1530, height: 700
+      },
+      details: [
+        "Degree planning at U-M requires manually cross-referencing messy unofficial PDF transcripts against dozens of strict prerequisites, distribution requirements, and credit rules. With academic advisors often in high demand and with limited availability, we wanted to simplify and ease this process through conversational AI.",
+        "Our application is a deterministic validation pipeline that parses uploaded PDF transcripts, checks completed credits against a structured EECS catalog database, combines a student's degree audit with data from over 500 EECS courses, and uses multi-step LLM tool calling to stream prerequisite-verified schedule cards directly into the UI.",
+        "PostgreSQL-backed document caching maintains context, while streamed responses and custom React components make recommendations more interactive."
+      ],
+      diagramTitle: "Application Architecture",
+      diagram: `[Student PDF Transcript]
+          │
+          ▼  (Text Extraction & Course Code Parsing)
+[FastAPI Ingestion Service]
+          │
+          ▼  (Cross-Reference Against Degree Catalog)
+[PostgreSQL Database] ──(500+ EECS Courses, Prerequisites & Core Rules)
+          │
+          ▼  (Verified History & Prerequisite Tree)
+[OpenAI Agent Engine] ──(Multi-Step Tool Calling for Degree Audit)
+          │
+          ▼  (Server-Sent Events / SSE Stream)
+[Interactive Course Cards UI] (Next.js & React on Vercel)`
     },
     {
       id: "proj-selectaurant",
       title: "Selectaurant",
-      badge: "Real-Time Multiplayer",
-      category: "Full-Stack & Systems",
-      tagline: "Real-time multiplayer voting app that eliminates group indecision when picking where to eat.",
+      category: "Team Project / Real-Time Multiplayer",
+      tagline: "Real-time multiplayer voting app eliminating group indecision when picking where to eat through collaborative restaurant discovery and real-time multiplayer voting.",
       liveUrl: "https://selectaraunt.up.railway.app/",
       githubUrl: "https://github.com/MishanGagnon/restaurant",
-      techStack: ["Next.js", "Node.js", "TypeScript", "Tailwind CSS", "Supabase", "Socket.io", "Google Places API"],
-      highlights: [
-        "Architected live multiplayer voting lobbies with Socket.io WebSockets to synchronize member votes and real-time room states.",
-        "Integrated Google Places API to dynamically filter nearby restaurants and built Node.js endpoints with Supabase for instant tallying."
+      techStack: ["Next.js", "Node.js", "TypeScript", "Tailwind CSS", "Supabase", "Socket.IO", "Google Places API"],
+      preview: {
+        src: asset("projects/selectaurant.png"),
+        alt: "Selectaurant home screen with options to join or host a session.",
+        width: 1416, height: 1116
+      },
+      details: [
+        "We built Selectaurant to solve a familiar problem: deciding where to eat with a group of friends.",
+        "The application retrieves nearby restaurants through the Google Places API and lets participants vote in shared multiplayer lobbies via private 6 digit room codes. Restaurant card swipes and live vote counts synchronize instantly across all devices, eliminating refreshes and locking in a winning pick automatically.",
+        "Socket.IO keeps votes and room states synchronized across connected users, while Node.js and Supabase support the backend."
       ],
-      deepDive: {
-        problem: "Picking a restaurant with a group of friends usually leads to endless group-chat debates and indecision. Standard voting apps feel slow and disconnected because participants can't see votes or card swipes happening in real time.",
-        solution: "Built a live multiplayer room system where friends join via private 6-digit room codes. Using WebSockets, restaurant card swipes and live vote counts synchronize instantly across all devices, eliminating refreshes and locking in a winning pick automatically.",
-        architecture: `[Lobby Host & Friends] ──(Join via 6-Digit Room Code)──▶ [Client Next.js App]
+      diagramTitle: "Application Architecture",
+      diagram: `[Lobby Host & Friends] ──(Join via 6-Digit Room Code)──▶ [Client Next.js App]
                                                                   │
                                                        (Location & Diet Filters)
                                                                   ▼
@@ -235,56 +331,19 @@ export const portfolioData = {
           │
           ▼  (Instant Consensus & Winning Restaurant Reveal)
 [All Connected Devices]`
-      }
-    },
-    {
-      id: "proj-umazing",
-      title: "UMazing • AI Academic Advisor",
-      badge: "AI & Distributed Workflow",
-      category: "AI & Systems",
-      tagline: "Conversational AI degree advisor that audits student transcripts and generates prerequisite-verified course recommendations.",
-      devpostUrl: "https://devpost.com/software/umazing",
-      githubUrl: "https://github.com/MishanGagnon/mhacks2024",
-      techStack: ["Next.js", "TypeScript", "Python", "PostgreSQL", "FastAPI", "OpenAI", "Railway", "Vercel"],
-      highlights: [
-        "Parsed 500+ EECS course catalogs and built PDF transcript ingestion services backed by PostgreSQL caching for conversational continuity.",
-        "Architected backend API routes integrating OpenAI multi-step tool calling to validate strict degree requirements and stream custom React components to enhance course recommendation advice."
-      ],
-      deepDive: {
-        problem: "Degree planning at U-M requires manually cross-referencing messy unofficial PDF transcripts against dozens of strict prerequisites, distribution requirements, and credit rules, which generic chatbots frequently hallucinate.",
-        solution: "Built a deterministic validation pipeline that parses uploaded PDF transcripts, checks completed credits against a structured EECS catalog database, and uses multi-step LLM tool calling to stream prerequisite-verified schedule cards directly into the UI.",
-        architecture: `[Student PDF Transcript]
-          │
-          ▼  (Text Extraction & Course Code Parsing)
-[FastAPI Ingestion Service]
-          │
-          ▼  (Cross-Reference Against Degree Catalog)
-[PostgreSQL Database] ──(500+ EECS Courses, Prerequisites & Core Rules)
-          │
-          ▼  (Verified History & Prerequisite Tree)
-[OpenAI Agent Engine] ──(Multi-Step Tool Calling for Degree Audit)
-          │
-          ▼  (Server-Sent Events / SSE Stream)
-[Interactive Course Cards UI] (Next.js & React on Vercel)`
-      }
     },
     {
       id: "proj-neuroprosthetics",
       title: "Michigan Neuroprosthetics - Pediatric Device Interface",
-      badge: "Hardware & Telemetry",
-      category: "Mobile & Embedded Systems",
+      category: "Mobile & Embedded Systems / Hardware & Telemetry",
       tagline: "iOS companion app and telemetry interface connecting pediatric patients with smart prosthetic arm hardware.",
-      liveUrl: null,
-      githubUrl: null,
       techStack: ["React Native", "Node.js", "Express.js", "BLE", "REST APIs", "Figma"],
-      highlights: [
-        "Designed iOS app flows & User Journey Maps in Figma and React Native to scaffold the app UI.",
-        "Integrated Bluetooth Low Energy (BLE) communication protocols & Node.js API pairing flows to establish persistent, low-latency device pairing with our prosthetic arm firmware and synchronize real-time motor telemetry."
+      details: [
+        "Calibrating prosthetic arms traditionally requires clinical software and tethered cables. For pediatric patients, these setups are intimidating, rigid, and fail to provide quick, encouraging visual feedback during motor grip training.",
+        "I designed the iOS flows in Figma and built the interface in React Native. The app pairs with the arm over Bluetooth Low Energy and uses live grip and pressure readings to give children feedback during calibration exercises."
       ],
-      deepDive: {
-        problem: "Calibrating prosthetic arms traditionally requires clinical software and tethered cables. For pediatric patients, these setups are intimidating, rigid, and fail to provide quick, encouraging visual feedback during motor grip training.",
-        solution: "Engineered a wireless, child-friendly iOS companion app that automatically pairs with arm firmware over Bluetooth Low Energy (BLE). It streams real-time grip tension and sensor metrics into gamified calibration exercises that keep young patients engaged.",
-        architecture: `[Smart Prosthetic Arm Hardware] (Grip Motors & Pressure Sensors)
+      diagramTitle: "Application Architecture",
+      diagram: `[Smart Prosthetic Arm Hardware] (Grip Motors & Pressure Sensors)
           │
           ▼  (Wireless Advertising & Auto-Handshake)
 [Bluetooth Low Energy (BLE)] ──(CoreBluetooth GATT Service)
@@ -295,7 +354,6 @@ export const portfolioData = {
           ├────────────────────────────────────────┐
           ▼ (Real-time Visual Feedback)            ▼ (Auth & Calibration Profiles)
 [Gamified Calibration UI]                 [Node.js / Express Backend]`
-      }
     }
   ],
 

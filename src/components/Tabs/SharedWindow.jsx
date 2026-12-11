@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion'
 import TimelineExperience from '../Experience/TimelineExperience'
 import NarrowProjects from '../Projects/NarrowProjects'
 import EducationSection from '../Education/EducationSection'
-import NarrowSkills from '../Skills/NarrowSkills'
 
 export default function SharedWindow({ portfolioData }) {
   const [activeTab, setActiveTab] = useState('experience')
@@ -12,7 +11,6 @@ export default function SharedWindow({ portfolioData }) {
     { id: 'experience', label: 'Experience', count: portfolioData.experiences.length },
     { id: 'projects', label: 'Projects', count: portfolioData.projects.length },
     { id: 'education', label: 'Education' },
-    { id: 'skills', label: 'Skills' },
   ]
 
   return (
@@ -22,7 +20,7 @@ export default function SharedWindow({ portfolioData }) {
       <div className="w-full h-px bg-gradient-to-r from-transparent via-zinc-800 to-transparent" />
       
       {/* Minimalist Tab Navigation with Number Counters & Sliding Underline */}
-      <div className="flex items-center gap-6 sm:gap-8 border-b border-zinc-900/80 pb-2.5">
+      <div className="flex items-center justify-center gap-3 min-[375px]:gap-6 sm:gap-8 border-b border-zinc-900/80 pb-2.5">
         {tabs.map((tab) => {
           const isActive = activeTab === tab.id
 
@@ -30,7 +28,7 @@ export default function SharedWindow({ portfolioData }) {
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`relative pb-2.5 text-sm font-medium transition-colors select-none flex items-center gap-1.5 ${
+              className={`relative pb-2.5 text-xs min-[375px]:text-sm font-medium transition-colors select-none flex items-center gap-1.5 ${
                 isActive ? 'text-white' : 'text-zinc-500 hover:text-zinc-300'
               }`}
             >
@@ -92,18 +90,6 @@ export default function SharedWindow({ portfolioData }) {
               transition={{ duration: 0.18 }}
             >
               <EducationSection education={portfolioData.education} />
-            </motion.div>
-          )}
-
-          {activeTab === 'skills' && (
-            <motion.div
-              key="tab-skills"
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.18 }}
-            >
-              <NarrowSkills skillsData={portfolioData.skills} />
             </motion.div>
           )}
         </AnimatePresence>

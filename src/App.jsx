@@ -26,7 +26,7 @@ export default function App() {
         {/* Minimal Hero (Bigger avatar & typography, aesthetic social pills, permanent info) */}
         <MinimalHero personal={portfolioData.personal} />
 
-        {/* Shared Window (Experience, Projects, Education, Skills) */}
+        {/* Shared Window (Experience, Projects, Education) */}
         <SharedWindow portfolioData={portfolioData} />
 
       </main>

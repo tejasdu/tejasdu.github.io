@@ -1,0 +1,144 @@
+.project-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.35rem;
+  color: #d4d4d8;
+}
+
+.project-entry + .project-entry {
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid #27272a;
+}
+
+.project-entry :focus-visible {
+  outline: 2px solid #7dd3fc;
+  outline-offset: 3px;
+}
+
+.project-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (min-width: 640px) {
+  .project-split { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); }
+}
+
+.project-intro { display: grid; gap: 0.65rem; }
+.project-meta, .project-diagram figcaption {
+  color: #a1a1aa;
+  font: 0.75rem/1.65 "Fira Code", monospace;
+}
+
+.project-entry h2 {
+  margin-top: 0.45rem;
+  color: #fafafa;
+  font-size: clamp(1.7rem, 4.4vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.project-purpose { color: #e4e4e7; line-height: 1.55; }
+.project-links { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 0.35rem;
+  color: #f4f4f5;
+  font-size: 0.875rem;
+  text-decoration: underline #71717a;
+  text-underline-offset: 0.25em;
+}
+
+.project-links a:hover { color: #bae6fd; }
+.project-preview {
+  overflow: hidden;
+  border: 1px solid #34353b;
+  border-radius: 6px;
+  background: #09090b;
+}
+
+.project-preview img { width: 100%; height: auto; }
+.project-preview:hover { border-color: #a1a1aa; }
+.project-folder { --panel: #111113; --edge: #3f3f46; }
+.project-folder button {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 0.75rem;
+  min-height: 44px;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: #18181b;
+  font: 500 0.875rem/1.4 "Fira Code", monospace;
+  transition: border-radius 180ms ease, background 180ms ease;
+}
+.project-folder button:hover { color: #bae6fd; }
+.project-folder button[aria-expanded="true"] {
+  background: var(--panel);
+  border-bottom-color: var(--panel);
+  border-radius: 9px 9px 0 0;
+}
+.project-folder svg { transition: transform 260ms ease; }
+.project-folder [aria-expanded="true"] svg { transform: rotate(180deg); }
+
+/* Overlap the borders by one pixel so the tab opens into the panel. */
+.project-drawer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 0fr;
+  margin-top: -1px;
+  transition: grid-template-rows 260ms ease;
+}
+.project-clip { min-height: 0; overflow: hidden; }
+.project-folder [aria-expanded="true"] + .project-drawer { grid-template-rows: 1fr; }
+.project-details {
+  padding: clamp(0.875rem, 3vw, 1.25rem);
+  border: 1px solid var(--edge);
+  border-radius: 0 9px 9px 9px;
+  background: var(--panel);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+.project-details p { max-width: 68ch; }
+.project-details p + p { margin-top: 0.8rem; }
+.project-diagram {
+  margin-top: 1.25rem;
+  padding: 0.75rem;
+  border: 1px solid #34343a;
+  border-radius: 9px;
+  background: #18181b;
+}
+.project-diagram figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #34343a;
+}
+.project-diagram figcaption span:first-child { color: #67e8f9; font-weight: 500; }
+.project-diagram pre, .project-diagram a {
+  display: block;
+  overflow-x: auto;
+  margin-top: 0.65rem;
+  padding: 0.8rem;
+  border: 1px solid #34343a;
+  border-radius: 7px;
+  background: #09090b;
+  font: 0.75rem/1.55 "Fira Code", monospace;
+}
+.project-diagram img { width: min(100%, 29rem); height: auto; margin: auto; }
+@media (prefers-reduced-motion: reduce) {
+  .project-folder button, .project-folder svg, .project-drawer { transition: none; }
+}

@@ -16,7 +16,7 @@ export const portfolioData = {
       email: "tejasd2022@gmail.com",
       phone: "+1 (734) 489-4824",
       substack: "https://tejasdu.substack.com/",
-      resume: "https://drive.google.com/file/d/1xhnspHIxKwvVYdZ-IncYfYQGKHef3mAQ/view?usp=sharing",
+      resume: "https://drive.google.com/file/d/13gznMslX1CAzfUujkzkGXp8K1d2MxbnN/view?usp=sharing",
     },
     bentoHighlights: [
       {
